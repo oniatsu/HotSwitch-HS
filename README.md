@@ -11,6 +11,8 @@ It supports two main modes:
 
 ---
 
+**Hammerspoon 2 migration is in progress.** The preliminary port has not been verified on macOS 27. See the [migration guide and verification checklist](doc/migration-hammerspoon2.md).
+
 # Installation
 
 ## 1. Install [Hammerspoon](https://www.hammerspoon.org/)
